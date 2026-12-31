@@ -36,3 +36,8 @@ Use the milestone map for the project-wide dependency order, the source bridge f
 ## Claim boundaries
 
 For clean programs, N*=Theta(r^2/epsilon) holds at k=1, and N*=Theta(r k^2/epsilon) holds for k>=r, uniformly over 1<=r<d and 0<epsilon<=1/8. For every positive k the lower order is (r^2+r k^2)/epsilon and the constructive upper order is (r^2 k+r k^2)/epsilon. Contamination adds floor order min(1,k r (1-a)/a), and the same copy orders suffice in the matched regimes when k r (1-a)/a <= epsilon/(4 pi). The classical-record sample law is Theta(r d/epsilon) for one clean target at r<=d/2. Contaminated comparable upper and lower orders in the classical-record model are established for rank one and one target. The models concern unconditional channels on jointly available data, and the resource law describes copies. Public analytical proofs supply the general statements; verification covers finite examples.
+
+## Returning a program for another batch
+
+- [Argument and assumptions](science/return-program.md) — For batches at least as large as the program rank, returning all specimens jointly with the reflected data changes the optimal copy cost from order rk²/ε to order rk²/ε², even if the returned specimens need only be correct as a mixed state.
+- [Finite example](verification/check_return_program.py) — Finite amplitude comparison and orthogonal reflection witness. The upper and lower resource orders are matched only at k at least r.

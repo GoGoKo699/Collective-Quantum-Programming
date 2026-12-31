@@ -437,3 +437,9 @@ For the contaminated model, use positive order to construct one density operator
 [W1]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf
 [W2]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf
 [W3]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf
+
+## Returning a program for another batch
+
+Suppose the output data look correct but carry a flag correlated with the program. Can the program be used again with the same guarantee? Telescope the joint channel error for repeated batches.
+
+[Starting result](../science/parallel_program.md) · [Solution](../science/return-program.md) · [Finite example](../verification/check_return_program.py)

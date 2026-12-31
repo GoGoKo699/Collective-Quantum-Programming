@@ -90,6 +90,12 @@ OPENBLAS_NUM_THREADS=1 python3 verification/check_contamination.py
 
 The checked-in [construction and pair-converse results](verification/results.json) and [transfer results](verification/transfer_results.json) contain the actual numerical output. The first suite covers swap moments, variance, entangled-reference channel examples, symmetric sweeps and the converse geometry in small dimensions. The transfer suite checks the anchored routes, exact source mixing and error normalization, including entangled references. The [contamination checks](verification/README.md#checks-for-contaminated-programs) cover compatible specimens, the phase witness and reference-assisted collision bounds. Floating-point checks support the implementation; the universal statements follow from the analytical proofs.
 
+## Returning a program for another batch
+
+For batches at least as large as the program rank, returning all specimens jointly with the reflected data changes the optimal copy cost from order rk²/ε to order rk²/ε², even if the returned specimens need only be correct as a mixed state.
+
+[Proof and scope](science/return-program.md) · [Reproduce the calculation](verification/README.md#return-program)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
