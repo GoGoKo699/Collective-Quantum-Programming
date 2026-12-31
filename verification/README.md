@@ -72,3 +72,25 @@ OPENBLAS_NUM_THREADS=1 python3 verification/check_contamination.py
 ```
 
 The deterministic suite checks the trace cost of a common training density, the compatible-reflection phase witness, the balanced recognition loss identity, and the rank-two example. It also probes the collision bound on reference-assisted inputs, including maximally entangled inputs. The [analytic treatment](../science/contaminated_reflections.md) gives the full diamond-norm bound.
+
+## return-program
+
+[Proof](../science/return-program.md) · [Script](check_return_program.py)
+
+Two data qutrits, rank-two program with a retained purifying register, collision times .07, .13 and .21. Construct the entire swap sum, compress its matrix exponential and compare the resulting contraction to the ideal data unitary. Operator norms and a two-row reflection witness use 1e-12 slack for small Hermitian matrices and matrix powers.
+
+Run with Python 3.11 or later and NumPy at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_return_program.py
+```
+
+Expected output follows.
+
+```text
+0.07 amplitude deficit 0.005507437 bound 0.0055125
+0.13 amplitude deficit 0.01895233 bound 0.0190125
+0.21 amplitude deficit 0.049203621 bound 0.0496125
+```
+
+Finite amplitude comparison and orthogonal reflection witness. The upper and lower resource orders are matched only at k at least r.

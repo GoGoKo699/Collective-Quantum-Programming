@@ -199,3 +199,7 @@ N_{\mathrm{tot}}
 Thus the copy order is $`O((r^2k+rk^2)/\epsilon)`$ for all positive $`k`$ and $`O(rk^2/\epsilon)`$ when $`k\ge r`$. The finite-gate construction uses group error $`\epsilon/(2q)`$ before synthesis, which doubles the coefficient in the displayed copy-count formula and reserves the remaining error for implementing the known rotations. Full gate, storage, source-preparation, and synthesis charges are given in [resources.md](resources.md).
 
 The data registers within a group must be jointly available. Reusing a specimen during its short collision does not provide a returned catalyst or an online oracle for future adaptive inputs.
+
+## Returning a program for another batch
+
+For batches at least as large as the program rank, returning all specimens jointly with the reflected data changes the optimal copy cost from order rk²/ε to order rk²/ε², even if the returned specimens need only be correct as a mixed state. See the [derivation and assumptions](return-program.md).

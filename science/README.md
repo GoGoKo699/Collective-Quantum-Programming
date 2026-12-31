@@ -16,3 +16,7 @@ Read the pages in this order for the complete argument:
 The [related-work account](../references/RELATED_WORK.md) identifies the established HME interaction, collision architecture and lower-bound methods, and states the resource law added here. The [verification guide](../verification/README.md) connects the numerical checks to the equations they test and explains their limits.
 
 Each proof has one authoritative home. The general upper bound applies to every positive batch size; matching optimality is asserted for the single-target and large-batch regimes stated in the theorem. The imported classification theorem retains its authoritative source; the transfer itself is proved here.
+
+## Returning a program for another batch
+
+For batches at least as large as the program rank, returning all specimens jointly with the reflected data changes the optimal copy cost from order rk²/ε to order rk²/ε², even if the returned specimens need only be correct as a mixed state. [Proof](return-program.md) · [Calculation](../verification/check_return_program.py)
